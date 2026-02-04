@@ -5,7 +5,7 @@ OUTDIR="artifacts/netmap/$TS"
 mkdir -p "$OUTDIR"
 
 # CHANGE THIS to your subnet (examples below)
-SUBNET="192.168.150.129/24"
+SUBNET="192.168.xxx.xxx/24"
 
 nmap -sS -p 1-1024 -oX "$OUTDIR/nmap.xml" "$SUBNET"
 
